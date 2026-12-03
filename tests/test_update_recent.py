@@ -39,7 +39,7 @@ class Recent(unittest.TestCase):
 
     def test_block_is_replaced_and_names_escaped(self):
         out = ur.replace_block(README, ur.recent([repo("a<b", 3)]))
-        self.assertIn('<a href="https://github.com/RunIO-dev/a<b">a&lt;b</a> <sub>(3 Nov 2026)</sub>', out)
+        self.assertIn('<p><a href="https://github.com/RunIO-dev/a<b">a&lt;b</a></p>', out)
         self.assertTrue(out.startswith("# x\n<!-- recent:start -->\n<p>") and out.endswith("<!-- recent:end -->\nend\n"))
 
     def test_failure_leaves_readme_untouched(self):

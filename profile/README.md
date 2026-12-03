@@ -33,7 +33,7 @@ RunIO publishes free courses and small open-source packages for PHP developers. 
 ### Recently updated
 
 <!-- recent:start -->
-<p><a href="https://github.com/RunIO-dev/runio-easyadmin-ux">runio-easyadmin-ux</a> <sub>(30 Nov 2026)</sub> · <a href="https://github.com/RunIO-dev/review-gate">review-gate</a> <sub>(30 Nov 2026)</sub> · <a href="https://github.com/RunIO-dev/claude-code-automation-cookbook">claude-code-automation-cookbook</a> <sub>(30 Nov 2026)</sub> · <a href="https://github.com/RunIO-dev/runio-script-ui">runio-script-ui</a> <sub>(29 Nov 2026)</sub> · <a href="https://github.com/RunIO-dev/php-0-to-hero">php-0-to-hero</a> <sub>(23 Nov 2026)</sub></p>
+<p><a href="https://github.com/RunIO-dev/runio-easyadmin-ux">runio-easyadmin-ux</a> · <a href="https://github.com/RunIO-dev/review-gate">review-gate</a> · <a href="https://github.com/RunIO-dev/claude-code-automation-cookbook">claude-code-automation-cookbook</a> · <a href="https://github.com/RunIO-dev/runio-script-ui">runio-script-ui</a> · <a href="https://github.com/RunIO-dev/php-0-to-hero">php-0-to-hero</a></p>
 <!-- recent:end -->
 
 ### Latest videos

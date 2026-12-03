@@ -19,7 +19,6 @@ import urllib.request
 ORG = "RunIO-dev"
 API = f"https://api.github.com/orgs/{ORG}/repos?type=public&sort=pushed&per_page=100"
 LIMIT = 5
-MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 BLOCK = re.compile(r"(<!-- recent:start -->\n).*?(\n<!-- recent:end -->)", re.DOTALL)
 
 
@@ -55,10 +54,7 @@ def recent(repos, limit=LIMIT):
 
 
 def render(rows):
-    items = []
-    for r in rows:
-        date = f"{r['pushed'].day} {MONTHS[r['pushed'].month - 1]} {r['pushed'].year}"
-        items.append(f"<a href=\"{r['url']}\">{html.escape(r['name'])}</a> <sub>({date})</sub>")
+    items = [f"<a href=\"{r['url']}\">{html.escape(r['name'])}</a>" for r in rows]
     return "<p>" + " · ".join(items) + "</p>"
 
 

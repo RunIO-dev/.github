@@ -33,7 +33,7 @@ RunIO publishes free courses and small open-source packages for PHP developers. 
 ### Recently updated
 
 <!-- recent:start -->
-<p><a href="https://github.com/RunIO-dev/runio-script-ui">runio-script-ui</a> · <a href="https://github.com/RunIO-dev/workflow-gate">workflow-gate</a> · <a href="https://github.com/RunIO-dev/claude-code-automation-cookbook">claude-code-automation-cookbook</a> · <a href="https://github.com/RunIO-dev/php-0-to-hero">php-0-to-hero</a> · <a href="https://github.com/RunIO-dev/runio-easyadmin-ux">runio-easyadmin-ux</a></p>
+<p><a href="https://github.com/RunIO-dev/workflow-gate">workflow-gate</a> · <a href="https://github.com/RunIO-dev/runio-script-ui">runio-script-ui</a> · <a href="https://github.com/RunIO-dev/claude-code-automation-cookbook">claude-code-automation-cookbook</a> · <a href="https://github.com/RunIO-dev/php-0-to-hero">php-0-to-hero</a> · <a href="https://github.com/RunIO-dev/runio-easyadmin-ux">runio-easyadmin-ux</a></p>
 <!-- recent:end -->
 
 ### Latest videos
@@ -41,9 +41,9 @@ RunIO publishes free courses and small open-source packages for PHP developers. 
 <!-- videos:start style=cards -->
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=knsdE1Kd_D0"><img src="https://i.ytimg.com/vi/knsdE1Kd_D0/mqdefault.jpg" alt="Your editor and the terminal | PHP from Zero to Hero, chapter 4" width="100%"></a><br><a href="https://www.youtube.com/watch?v=knsdE1Kd_D0">Your editor and the terminal | PHP from Zero to Hero, chapter 4</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=1gpuDu9lKi4"><img src="https://i.ytimg.com/vi/1gpuDu9lKi4/mqdefault.jpg" alt="The setup check | PHP from Zero to Hero, chapter 3" width="100%"></a><br><a href="https://www.youtube.com/watch?v=1gpuDu9lKi4">The setup check | PHP from Zero to Hero, chapter 3</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=RlishckmP1o"><img src="https://i.ytimg.com/vi/RlishckmP1o/mqdefault.jpg" alt="Installing PHP | PHP from Zero to Hero, chapter 2" width="100%"></a><br><a href="https://www.youtube.com/watch?v=RlishckmP1o">Installing PHP | PHP from Zero to Hero, chapter 2</a></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=waOkMq5hDtU"><img src="https://i.ytimg.com/vi/waOkMq5hDtU/mqdefault.jpg" alt="What programming is, and what PHP is for | PHP from Zero to Hero, chapter 1" width="100%"></a><br><a href="https://www.youtube.com/watch?v=waOkMq5hDtU">What programming is, and what PHP is for | PHP from Zero to Hero, chapter 1</a></td>
 </tr>
 </table>
 <!-- videos:end -->

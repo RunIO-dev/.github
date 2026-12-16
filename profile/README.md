@@ -41,9 +41,9 @@ RunIO publishes free courses and small open-source packages for PHP developers. 
 <!-- videos:start style=cards -->
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=bkirRMmiRFI"><img src="https://i.ytimg.com/vi/bkirRMmiRFI/mqdefault.jpg" alt="Comparison and logic | PHP from Zero to Hero, chapter 10" width="100%"></a><br><a href="https://www.youtube.com/watch?v=bkirRMmiRFI">Comparison and logic | PHP from Zero to Hero, chapter 10</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=x_ApNjlbRbE"><img src="https://i.ytimg.com/vi/x_ApNjlbRbE/mqdefault.jpg" alt="Numbers and arithmetic | PHP from Zero to Hero, chapter 9" width="100%"></a><br><a href="https://www.youtube.com/watch?v=x_ApNjlbRbE">Numbers and arithmetic | PHP from Zero to Hero, chapter 9</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=0GAqAjgwxjc"><img src="https://i.ytimg.com/vi/0GAqAjgwxjc/mqdefault.jpg" alt="Strings | PHP from Zero to Hero, chapter 8" width="100%"></a><br><a href="https://www.youtube.com/watch?v=0GAqAjgwxjc">Strings | PHP from Zero to Hero, chapter 8</a></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=8YDA9mQbtq4"><img src="https://i.ytimg.com/vi/8YDA9mQbtq4/mqdefault.jpg" alt="Data types | PHP from Zero to Hero, chapter 7" width="100%"></a><br><a href="https://www.youtube.com/watch?v=8YDA9mQbtq4">Data types | PHP from Zero to Hero, chapter 7</a></td>
 </tr>
 </table>
 <!-- videos:end -->

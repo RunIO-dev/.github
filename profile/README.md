@@ -33,7 +33,7 @@ RunIO publishes free courses and small open-source packages for PHP developers. 
 ### Recently updated
 
 <!-- recent:start -->
-<p><a href="https://github.com/RunIO-dev/php-0-to-hero">php-0-to-hero</a> · <a href="https://github.com/RunIO-dev/runio-script-ui">runio-script-ui</a> · <a href="https://github.com/RunIO-dev/workflow-gate">workflow-gate</a> · <a href="https://github.com/RunIO-dev/claude-code-automation-cookbook">claude-code-automation-cookbook</a> · <a href="https://github.com/RunIO-dev/runio-easyadmin-ux">runio-easyadmin-ux</a></p>
+<p><a href="https://github.com/RunIO-dev/runio-script-ui">runio-script-ui</a> · <a href="https://github.com/RunIO-dev/php-0-to-hero">php-0-to-hero</a> · <a href="https://github.com/RunIO-dev/workflow-gate">workflow-gate</a> · <a href="https://github.com/RunIO-dev/claude-code-automation-cookbook">claude-code-automation-cookbook</a> · <a href="https://github.com/RunIO-dev/runio-easyadmin-ux">runio-easyadmin-ux</a></p>
 <!-- recent:end -->
 
 ### Latest videos
@@ -41,9 +41,9 @@ RunIO publishes free courses and small open-source packages for PHP developers. 
 <!-- videos:start style=cards -->
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=Fc9bTioNHsw"><img src="https://i.ytimg.com/vi/Fc9bTioNHsw/mqdefault.jpg" alt="if, else and match | PHP from Zero to Hero, chapter 11" width="100%"></a><br><a href="https://www.youtube.com/watch?v=Fc9bTioNHsw">if, else and match | PHP from Zero to Hero, chapter 11</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=bkirRMmiRFI"><img src="https://i.ytimg.com/vi/bkirRMmiRFI/mqdefault.jpg" alt="Comparison and logic | PHP from Zero to Hero, chapter 10" width="100%"></a><br><a href="https://www.youtube.com/watch?v=bkirRMmiRFI">Comparison and logic | PHP from Zero to Hero, chapter 10</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=x_ApNjlbRbE"><img src="https://i.ytimg.com/vi/x_ApNjlbRbE/mqdefault.jpg" alt="Numbers and arithmetic | PHP from Zero to Hero, chapter 9" width="100%"></a><br><a href="https://www.youtube.com/watch?v=x_ApNjlbRbE">Numbers and arithmetic | PHP from Zero to Hero, chapter 9</a></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=0GAqAjgwxjc"><img src="https://i.ytimg.com/vi/0GAqAjgwxjc/mqdefault.jpg" alt="Strings | PHP from Zero to Hero, chapter 8" width="100%"></a><br><a href="https://www.youtube.com/watch?v=0GAqAjgwxjc">Strings | PHP from Zero to Hero, chapter 8</a></td>
 </tr>
 </table>
 <!-- videos:end -->

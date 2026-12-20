@@ -41,9 +41,9 @@ RunIO publishes free courses and small open-source packages for PHP developers. 
 <!-- videos:start style=cards -->
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=jWrlAyHWbRo"><img src="https://i.ytimg.com/vi/jWrlAyHWbRo/mqdefault.jpg" alt="Working with arrays | PHP from Zero to Hero, chapter 14" width="100%"></a><br><a href="https://www.youtube.com/watch?v=jWrlAyHWbRo">Working with arrays | PHP from Zero to Hero, chapter 14</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=rRx-3cAlDAw"><img src="https://i.ytimg.com/vi/rRx-3cAlDAw/mqdefault.jpg" alt="Arrays: lists and maps | PHP from Zero to Hero, chapter 13" width="100%"></a><br><a href="https://www.youtube.com/watch?v=rRx-3cAlDAw">Arrays: lists and maps | PHP from Zero to Hero, chapter 13</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=yHXI7hWmT38"><img src="https://i.ytimg.com/vi/yHXI7hWmT38/mqdefault.jpg" alt="Loops | PHP from Zero to Hero, chapter 12" width="100%"></a><br><a href="https://www.youtube.com/watch?v=yHXI7hWmT38">Loops | PHP from Zero to Hero, chapter 12</a></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=Fc9bTioNHsw"><img src="https://i.ytimg.com/vi/Fc9bTioNHsw/mqdefault.jpg" alt="if, else and match | PHP from Zero to Hero, chapter 11" width="100%"></a><br><a href="https://www.youtube.com/watch?v=Fc9bTioNHsw">if, else and match | PHP from Zero to Hero, chapter 11</a></td>
 </tr>
 </table>
 <!-- videos:end -->

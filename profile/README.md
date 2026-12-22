@@ -41,9 +41,9 @@ RunIO publishes free courses and small open-source packages for PHP developers. 
 <!-- videos:start style=cards -->
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=QGTtS-6VVuI"><img src="https://i.ytimg.com/vi/QGTtS-6VVuI/mqdefault.jpg" alt="Types on functions | PHP from Zero to Hero, chapter 16" width="100%"></a><br><a href="https://www.youtube.com/watch?v=QGTtS-6VVuI">Types on functions | PHP from Zero to Hero, chapter 16</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=hhJdhB2QWgU"><img src="https://i.ytimg.com/vi/hhJdhB2QWgU/mqdefault.jpg" alt="Functions | PHP from Zero to Hero, chapter 15" width="100%"></a><br><a href="https://www.youtube.com/watch?v=hhJdhB2QWgU">Functions | PHP from Zero to Hero, chapter 15</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=jWrlAyHWbRo"><img src="https://i.ytimg.com/vi/jWrlAyHWbRo/mqdefault.jpg" alt="Working with arrays | PHP from Zero to Hero, chapter 14" width="100%"></a><br><a href="https://www.youtube.com/watch?v=jWrlAyHWbRo">Working with arrays | PHP from Zero to Hero, chapter 14</a></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=rRx-3cAlDAw"><img src="https://i.ytimg.com/vi/rRx-3cAlDAw/mqdefault.jpg" alt="Arrays: lists and maps | PHP from Zero to Hero, chapter 13" width="100%"></a><br><a href="https://www.youtube.com/watch?v=rRx-3cAlDAw">Arrays: lists and maps | PHP from Zero to Hero, chapter 13</a></td>
 </tr>
 </table>
 <!-- videos:end -->

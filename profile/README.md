@@ -33,7 +33,7 @@ RunIO publishes free courses and small open-source packages for PHP developers. 
 ### Recently updated
 
 <!-- recent:start -->
-<p><a href="https://github.com/RunIO-dev/got-sick-of-ai">got-sick-of-ai</a> · <a href="https://github.com/RunIO-dev/runio-script-ui">runio-script-ui</a> · <a href="https://github.com/RunIO-dev/php-0-to-hero">php-0-to-hero</a> · <a href="https://github.com/RunIO-dev/workflow-gate">workflow-gate</a> · <a href="https://github.com/RunIO-dev/claude-code-automation-cookbook">claude-code-automation-cookbook</a></p>
+<p><a href="https://github.com/RunIO-dev/privacy">privacy</a> · <a href="https://github.com/RunIO-dev/got-sick-of-ai">got-sick-of-ai</a> · <a href="https://github.com/RunIO-dev/runio-script-ui">runio-script-ui</a> · <a href="https://github.com/RunIO-dev/php-0-to-hero">php-0-to-hero</a> · <a href="https://github.com/RunIO-dev/workflow-gate">workflow-gate</a></p>
 <!-- recent:end -->
 
 ### Latest videos
@@ -41,9 +41,9 @@ RunIO publishes free courses and small open-source packages for PHP developers. 
 <!-- videos:start style=cards -->
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=T71fbqXtuFE"><img src="https://i.ytimg.com/vi/T71fbqXtuFE/mqdefault.jpg" alt="Default values and named arguments | PHP from Zero to Hero, chapter 17" width="100%"></a><br><a href="https://www.youtube.com/watch?v=T71fbqXtuFE">Default values and named arguments | PHP from Zero to Hero, chapter 17</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=n1DY1GY_uKs"><img src="https://i.ytimg.com/vi/n1DY1GY_uKs/mqdefault.jpg" alt="CrowdSec for Shopware: blocklists and virtual patching rules" width="100%"></a><br><a href="https://www.youtube.com/watch?v=n1DY1GY_uKs">CrowdSec for Shopware: blocklists and virtual patching rules</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=QGTtS-6VVuI"><img src="https://i.ytimg.com/vi/QGTtS-6VVuI/mqdefault.jpg" alt="Types on functions | PHP from Zero to Hero, chapter 16" width="100%"></a><br><a href="https://www.youtube.com/watch?v=QGTtS-6VVuI">Types on functions | PHP from Zero to Hero, chapter 16</a></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=hhJdhB2QWgU"><img src="https://i.ytimg.com/vi/hhJdhB2QWgU/mqdefault.jpg" alt="Functions | PHP from Zero to Hero, chapter 15" width="100%"></a><br><a href="https://www.youtube.com/watch?v=hhJdhB2QWgU">Functions | PHP from Zero to Hero, chapter 15</a></td>
 </tr>
 </table>
 <!-- videos:end -->

@@ -41,9 +41,9 @@ RunIO publishes free courses and small open-source packages for PHP developers. 
 <!-- videos:start style=cards -->
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=H02SPoVr6Ss"><img src="https://i.ytimg.com/vi/H02SPoVr6Ss/mqdefault.jpg" alt="Errors and exceptions | PHP from Zero to Hero, chapter 19" width="100%"></a><br><a href="https://www.youtube.com/watch?v=H02SPoVr6Ss">Errors and exceptions | PHP from Zero to Hero, chapter 19</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=9uBa97hfVLA"><img src="https://i.ytimg.com/vi/9uBa97hfVLA/mqdefault.jpg" alt="Scope | PHP from Zero to Hero, chapter 18" width="100%"></a><br><a href="https://www.youtube.com/watch?v=9uBa97hfVLA">Scope | PHP from Zero to Hero, chapter 18</a></td>
 <td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=T71fbqXtuFE"><img src="https://i.ytimg.com/vi/T71fbqXtuFE/mqdefault.jpg" alt="Default values and named arguments | PHP from Zero to Hero, chapter 17" width="100%"></a><br><a href="https://www.youtube.com/watch?v=T71fbqXtuFE">Default values and named arguments | PHP from Zero to Hero, chapter 17</a></td>
-<td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=n1DY1GY_uKs"><img src="https://i.ytimg.com/vi/n1DY1GY_uKs/mqdefault.jpg" alt="CrowdSec for Shopware: blocklists and virtual patching rules" width="100%"></a><br><a href="https://www.youtube.com/watch?v=n1DY1GY_uKs">CrowdSec for Shopware: blocklists and virtual patching rules</a></td>
 </tr>
 </table>
 <!-- videos:end -->
